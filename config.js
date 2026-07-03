@@ -12,17 +12,10 @@ const profile = {
     instagram: "kazoradigital",
     telegram: "kazoradigital",
     email: "kazoradigital@gmail.com",
-    website: "https://louaipc143-oss.github.io/kazora/",
+    website: "",
 
-    // التحكم في الأزرار
-    showPhone: true,
-    showWhatsapp: true,
-    showInstagram: true,
-    showTelegram: true,
-    showEmail: true,
-    showWebsite: true,
-    showSaveContact: true,
-    showShare: true,
+    
+    
     theme: {
     primary: "#2e47b8",
     secondary: "#cacaca",

@@ -38,24 +38,28 @@ function loadLinks() {
 // إظهار وإخفاء الأزرار
 // ===============================
 
-function toggleButton(id, show) {
+// ===============================
+// إظهار وإخفاء الأزرار تلقائياً
+// ===============================
 
-    if (!show) {
-        document.getElementById(id).style.display = "none";
+function toggleButton(id, value) {
+
+    const button = document.getElementById(id);
+
+    if (!value || value.trim() === "") {
+        button.style.display = "none";
     }
 
 }
 
 function toggleButtons() {
 
-    toggleButton("phone", profile.showPhone);
-    toggleButton("whatsapp", profile.showWhatsapp);
-    toggleButton("instagram", profile.showInstagram);
-    toggleButton("telegram", profile.showTelegram);
-    toggleButton("email", profile.showEmail);
-    toggleButton("website", profile.showWebsite);
-    toggleButton("saveContact", profile.showSaveContact);
-    toggleButton("share", profile.showShare);
+    toggleButton("phone", profile.phone);
+    toggleButton("whatsapp", profile.whatsapp);
+    toggleButton("instagram", profile.instagram);
+    toggleButton("telegram", profile.telegram);
+    toggleButton("email", profile.email);
+    toggleButton("website", profile.website);
 
 }
 
