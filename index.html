@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kazora Card</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="card">
+
+    <img id="cover" src="" alt="Cover">
+
+    <div class="profile">
+
+        <img id="logo" src="" alt="Logo">
+
+        <h1 id="name"></h1>
+
+        <p id="title"></p>
+
+        <div id="buttons">
+
+            <a id="whatsapp" class="btn" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>WhatsApp</span>
+            </a>
+
+            <a id="instagram" class="btn" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+
+            <a id="telegram" class="btn" target="_blank">
+                <i class="fa-brands fa-telegram"></i>
+                <span>Telegram</span>
+            </a>
+
+            <a id="phone" class="btn">
+                <i class="fa-solid fa-phone"></i>
+                <span>الهاتف</span>
+            </a>
+
+            <a id="email" class="btn">
+                <i class="fa-solid fa-envelope"></i>
+                <span>البريد الإلكتروني</span>
+            </a>
+
+            <a id="website" class="btn" target="_blank">
+                <i class="fa-solid fa-globe"></i>
+                <span>الموقع الإلكتروني</span>
+            </a>
+
+            <a id="saveContact" class="btn" href="contact.vcf" download>
+                <i class="fa-solid fa-address-card"></i>
+                <span>حفظ جهة الاتصال</span>
+            </a>
+
+            <button id="share" class="btn">
+                <i class="fa-solid fa-share-nodes"></i>
+                <span>مشاركة البطاقة</span>
+            </button>
+            <div class="qr-section">
+    <h3>امسح لفتح البطاقة</h3>
+
+    <div id="qrcode"></div>
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
